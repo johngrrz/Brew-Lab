@@ -1,0 +1,10 @@
+# Archivos de respaldo temporales locales
+*.bak
+
+# Archivos del sistema macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Dependencias / logs locales si se agregan herramientas en el futuro
+node_modules/
+*.log
